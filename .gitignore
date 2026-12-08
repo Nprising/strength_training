@@ -1,0 +1,7 @@
+node_modules/
+dist/
+browser-check*.png
+*.local
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
